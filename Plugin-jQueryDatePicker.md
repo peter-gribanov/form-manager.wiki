@@ -9,12 +9,12 @@ _Сейчас ведется разработка плагина версии 1.
 *Актуальная версия*
 
  * Version: 1.0
- * http://form-manager.googlecode.com/svn/branches/plugins/4.0/jquerydatepicker_1.0/ - SVN 
+ * https://github.com/peter-gribanov/form-manager/tree/plugins/4.0/jquerydatepicker_1.0 - Git
 
 *Последняя успешная*
 
  * Version: 1.0
- * http://form-manager.googlecode.com/svn/branches/plugins/4.0/jquerydatepicker_1.0/ - SVN 
+ * https://github.com/peter-gribanov/form-manager/tree/plugins/4.0/jquerydatepicker_1.0 - Git
 
 # Зависимости
 
