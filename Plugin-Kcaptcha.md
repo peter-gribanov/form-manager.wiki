@@ -7,12 +7,12 @@ _Сейчас ведется разработка плагина версии 1.
 *Актуальная версия*
 
  * Version: 1.0
- * [http://form-manager.googlecode.com/svn/branches/plugins/4.0/kcaptcha_1.0/] - SVN 
+ * http://form-manager.googlecode.com/svn/branches/plugins/4.0/kcaptcha_1.0/ - SVN 
 
 *Последняя успешная*
 
  * Version: 1.0
- * [http://form-manager.googlecode.com/svn/branches/plugins/4.0/kcaptcha_1.0/] - SVN 
+ * http://form-manager.googlecode.com/svn/branches/plugins/4.0/kcaptcha_1.0/ - SVN 
 
 
 # Зависимоти
